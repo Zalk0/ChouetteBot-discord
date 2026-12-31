@@ -969,7 +969,7 @@ wheels = [
 
 [[package]]
 name = "skyhelper-networth"
-version = "0.0.8"
+version = "0.0.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -977,9 +977,9 @@ dependencies = [
     { name = "propcache" },
     { name = "typing-extensions", marker = "python_full_version < '3.15'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b7/7f/edd1cc914dbd7f6d31c7a94c15a8d3824ae256f8607eedb4094b5bf73a6b/skyhelper_networth-0.0.8.tar.gz", hash = "sha256:c4b79bcecab5f768f6d30a7dab3032add5e2fd47ea3634c5500f18a166f88fe5", size = 36934, upload-time = "2026-12-12T21:49:42.703Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d3/c3/5edb37a1fa2441b7a7fd73726a65fd630a326fe164361f0e413cc02256df/skyhelper_networth-0.0.9.tar.gz", hash = "sha256:2519277035ff99c651e21a2938eba4011d4a4d23d53781b042c8e1b5e90fd933", size = 37591, upload-time = "2026-12-29T20:32:50.115Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/47/c6dc255cd6ad7c2038a4b48d417e7e686a3b73b6e01c85acaa17bfcc82b7/skyhelper_networth-0.0.8-py3-none-any.whl", hash = "sha256:1599b39455178e8ea27b35fcb27d616545e961edd7bea58bde55bf640b1517f2", size = 66081, upload-time = "2026-12-12T21:49:41.696Z" },
+    { url = "https://files.pythonhosted.org/packages/06/89/e3135186762d61cdd34ed8b70e22056fb78aa96c3d53754c58126ec5273b/skyhelper_networth-0.0.9-py3-none-any.whl", hash = "sha256:c6dff151d8106bbae07118f829654acffa5ee0ffb35c91ff617214958c818664", size = 66820, upload-time = "2026-12-29T20:32:49.145Z" },
 ]
 
 [[package]]
